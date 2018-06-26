@@ -1,7 +1,7 @@
-**Here is the list of all the contributors who helped me create the playlist for Cyberpunk 2077 on Spotify !!**
+# **Here is the list of all the contributors who helped me create the playlist for Cyberpunk 2077 on Spotify !!**
 
-https://goo.gl/4ozrkk
-
+## Spotify playlist link: https://goo.gl/4ozrkk
+***
 * **Aerith**
 * **ALL MIGHT IS HERE**
 * **Korni**
