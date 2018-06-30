@@ -2,8 +2,8 @@
 
 ## Spotify playlist link: https://goo.gl/4ozrkk
 ***
-* **Aerith** * **Test**
-* **ALL MIGHT IS HERE** * **Test**
+* **Aerith**
+* **ALL MIGHT IS HERE**
 * **Korni**
 * **RED SCREEN OF DEATH**
 * **Zerveaux**
