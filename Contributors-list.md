@@ -2,10 +2,12 @@
 
 ## Spotify playlist link: https://goo.gl/4ozrkk
 ***
-* **Aerith                       |       TheHeroicOnion**
+* **Aerith**
 * **ALL MIGHT IS HERE**
 * **Korni**
 * **RED SCREEN OF DEATH**
 * **Zerveaux**
 * **Bucket**
 * **ByronFortescue**
+* **TheHeroicOnion**
+* **ASupportingTea**
