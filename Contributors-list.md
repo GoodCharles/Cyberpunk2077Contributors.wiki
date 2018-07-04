@@ -2,7 +2,7 @@
 
 ## Spotify playlist link: https://goo.gl/4ozrkk
 ***
-* **Aerith**
+* **Aerith                       |       TheHeroicOnion**
 * **ALL MIGHT IS HERE**
 * **Korni**
 * **RED SCREEN OF DEATH**
